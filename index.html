@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Character Encoding -->
+  <meta charset="UTF-8" />
+
+  <!-- Responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Website Title -->
+  <title>Wedding Invitation</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+</head>
+
+<body>
+
+  <div id="welcome-screen">
+
+    <div class="welcome-content">
+
+      <h1>Olivia & Ethan</h1>
+
+      <p>Wedding Invitation</p>
+
+      <button id="enter-btn">
+        💛 Tap To Enter 💛
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- ========================= -->
+  <!-- HEADER -->
+  <!-- ========================= -->
+
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <div class="logo">A&F</div>
+
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+
+          <li><a href="#story">Story</a></li>
+
+          <li><a href="#couple">Couple</a></li>
+
+          <li><a href="#gallery">Gallery</a></li>
+
+          <li><a href="#venue">Venue</a></li>
+
+          <li><a href="#rsvp">RSVP</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+          <button class="music-btn" id="music-icon">🎵</button>
+
+          <button class="theme-btn">🌙</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========================= -->
+  <!-- MAIN -->
+  <!-- ========================= -->
+
+  <main>
+    <!-- ========================= -->
+    <!-- HERO -->
+    <!-- ========================= -->
+
+    <section id="hero" data-aos="fade-up">
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-subtitle">WEDDING INVITATION</p>
+
+          <h1 class="hero-title" data-aos="zoom-in" data-aos-delay="300">
+            Olivia & Ethan
+          </h1>
+
+          <p class="hero-date" data-aos="fade-up" data-aos-delay="500">
+            10 December 2026
+          </p>
+
+
+          <p class="hero-location">Jaipur, Rajasthan</p>
+
+          <a href="#story"
+   class="hero-button"
+   data-aos="fade-up"
+   data-aos-delay="700">
+   Open Invitation
+</a>
+        </div>
+        <div class="scroll-indicator"></div>
+      </div>
+    </section>
+
+    <!-- ========================= -->
+    <!-- STORY -->
+    <!-- ========================= -->
+
+    <section id="story" data-aos="fade-up">
+      <div class="container">
+        <p class="section-subtitle">OUR STORY</p>
+
+        <h2 class="section-title">A Love Written By Destiny</h2>
+
+        <div class="section-divider"></div>
+
+        <p class="story-text">
+          Every love story is beautiful, but ours is our favorite. What
+          started with a simple meeting slowly became the most beautiful
+          journey of our lives. Now we invite you to celebrate this
+          unforgettable chapter with us.
+        </p>
+
+        <div class="story-image">
+          <img src="assets/images/couple.jpg" alt="Couple" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= -->
+    <!-- BRIDE & GROOM -->
+    <!-- ========================= -->
+
+    <section id="couple" data-aos="fade-right">
+      <div class="container">
+        <p class="section-subtitle">THE HAPPY COUPLE</p>
+
+        <h2 class="section-title">Meet The Bride & Groom</h2>
+
+        <div class="section-divider"></div>
+
+        <div class="couple-wrapper">
+          <!-- Bride -->
+
+          <div class="person-card">
+            <img src="assets/images/bride.jpg" alt="Bride" />
+
+            <h3>Olivia</h3>
+
+            <p>
+              A beautiful soul with endless kindness, whose smile lights up
+              every room.
+            </p>
+          </div>
+
+          <!-- Heart -->
+
+          <div class="heart">❤️</div>
+
+          <!-- Groom -->
+
+          <div class="person-card">
+            <img src="assets/images/groom.jpg" alt="Groom" />
+
+            <h3>Ethan</h3>
+
+            <p>
+              A gentleman with a caring heart, ready to begin a lifetime of
+              love.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================
+        COUNTDOWN
+=========================== -->
+
+    <section id="countdown" data-aos="fade-up">
+      <div class="container">
+        <p class="section-subtitle">UNTIL WE SAY "I DO"</p>
+
+        <h2 class="section-title">Countdown</h2>
+
+        <div class="section-divider"></div>
+
+        <p class="countdown-text">
+          Every moment brings us closer to our forever.
+        </p>
+
+        <div class="countdown-wrapper">
+          <div class="time-box">
+            <h3 id="days">00</h3>
+
+            <span>Days</span>
+          </div>
+
+          <div class="time-box">
+            <h3 id="hours">00</h3>
+
+            <span>Hours</span>
+          </div>
+
+          <div class="time-box">
+            <h3 id="minutes">00</h3>
+
+            <span>Minutes</span>
+          </div>
+
+          <div class="time-box">
+            <h3 id="seconds">00</h3>
+
+            <span>Seconds</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= -->
+    <!-- TIMELINE -->
+    <!-- ========================= -->
+
+    <section id="timeline" data-aos="fade-up">
+      <div class="container">
+        <p class="section-subtitle">WEDDING EVENTS</p>
+
+        <h2 class="section-title">Our Wedding Timeline</h2>
+
+        <div class="section-divider"></div>
+
+        <div class="timeline-wrapper">
+          <!-- Event 1 -->
+
+          <div class="timeline-card">
+            <h3>💍 Engagement</h3>
+
+            <p>10 December 2026</p>
+
+            <span>06:00 PM</span>
+          </div>
+
+          <!-- Event 2 -->
+
+          <div class="timeline-card">
+            <h3>🌿 Mehendi</h3>
+
+            <p>11 December 2026</p>
+
+            <span>11:00 AM</span>
+          </div>
+
+          <!-- Event 3 -->
+
+          <div class="timeline-card">
+            <h3>🟡 Haldi</h3>
+
+            <p>12 December 2026</p>
+
+            <span>09:00 AM</span>
+          </div>
+
+          <!-- Event 4 -->
+
+          <div class="timeline-card">
+            <h3>💒 Wedding</h3>
+
+            <p>13 December 2026</p>
+
+            <span>08:00 PM</span>
+          </div>
+
+          <!-- Event 5 -->
+
+          <div class="timeline-card">
+            <h3>🎉 Reception</h3>
+
+            <p>14 December 2026</p>
+
+            <span>07:30 PM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= -->
+    <!-- FAMILIES -->
+    <!-- ========================= -->
+
+    <section id="family" data-aos="fade-left">
+
+      <div class="container">
+
+        <p class="section-subtitle">
+          OUR FAMILIES
+        </p>
+
+        <h2 class="section-title">
+          Meet Our Families
+        </h2>
+
+        <div class="section-divider"></div>
+
+        <div class="family-wrapper">
+
+          <!-- Bride Family -->
+
+          <div class="family-card">
+
+            <h3>Bride Family</h3>
+
+            <p><strong>Father :</strong> Ahmed Khan</p>
+
+            <p><strong>Mother :</strong> Sofia Khan</p>
+
+            <p><strong>Brother :</strong> Ali Khan</p>
+
+            <p><strong>Sister :</strong> Sara Khan</p>
+
+          </div>
+
+          <!-- Groom Family -->
+
+          <div class="family-card">
+
+            <h3>Groom Family</h3>
+
+            <p><strong>Father :</strong> Imran Khan</p>
+
+            <p><strong>Mother :</strong> Ayesha Khan</p>
+
+            <p><strong>Brother :</strong> Arman Khan</p>
+
+            <p><strong>Sister :</strong> Zoya Khan</p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+    <!-- ========================= -->
+    <!-- GALLERY -->
+    <!-- ========================= -->
+
+    <section id="gallery" data-aos="zoom-in">
+      <div class="container">
+        <p class="section-subtitle">OUR MEMORIES</p>
+
+        <h2 class="section-title">Gallery</h2>
+
+        <div class="section-divider"></div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="assets/images/gallery/gallery1.jpg" alt="Gallery Image 1" />
+          </div>
+
+          <div class="gallery-item">
+            <img src="assets/images/gallery/gallery2.jpg" alt="Gallery Image 2" />
+          </div>
+
+          <div class="gallery-item">
+            <img src="assets/images/gallery/gallery3.jpg" alt="Gallery Image 3" />
+          </div>
+
+          <div class="gallery-item">
+            <img src="assets/images/gallery/gallery4.jpg" alt="Gallery Image 4" />
+          </div>
+
+          <div class="gallery-item">
+            <img src="assets/images/gallery/gallery5.jpg" alt="Gallery Image 5" />
+          </div>
+
+          <div class="gallery-item">
+            <img src="assets/images/gallery/gallery6.jpg" alt="Gallery Image 6" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= -->
+    <!-- VENUE -->
+    <!-- ========================= -->
+
+    <section id="venue" data-aos="fade-left">
+
+      <div class="container">
+
+        <p class="section-subtitle">
+          WEDDING VENUE
+        </p>
+
+        <h2 class="section-title">
+          Join Us At Our Venue
+        </h2>
+
+        <div class="section-divider"></div>
+
+        <div class="venue-wrapper">
+
+          <div class="venue-image">
+
+            <img src="assets/images/venue.jpg" alt="Wedding Venue">
+
+          </div>
+
+          <div class="venue-content">
+
+            <h3>Royal Palace Banquet</h3>
+
+            <p><strong>Address :</strong> Jaipur, Rajasthan</p>
+
+            <p><strong>Date :</strong> 13 December 2026</p>
+
+            <p><strong>Time :</strong> 08:00 PM</p>
+
+            <a href="#" class="btn">
+              Get Directions
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+    <!-- ========================= -->
+    <!-- RSVP -->
+    <!-- ========================= -->
+
+    <section id="rsvp" data-aos="zoom-in">
+      <div class="container">
+        <p class="section-subtitle">CONFIRM YOUR ATTENDANCE</p>
+
+        <h2 class="section-title">RSVP</h2>
+
+        <div class="section-divider"></div>
+
+        <form class="rsvp-form" autocomplete="off">
+          <input type="text" placeholder="Your Name" />
+
+          <input type="tel" placeholder="Phone Number" />
+
+          <input type="number" placeholder="Number of Guests" />
+
+          <select>
+            <option>Will you attend?</option>
+
+            <option>Yes, I Will Attend</option>
+
+            <option>Sorry, I Can't Attend</option>
+          </select>
+
+          <textarea rows="5" placeholder="Write a message..."></textarea>
+
+          <button type="submit" class="btn">Send RSVP</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================= -->
+  <!-- FOOTER -->
+  <!-- ========================= -->
+
+  <footer data-aos="fade-up">
+
+    <div class="container">
+
+      <h2>A&F</h2>
+
+      <p>
+        Thank you for being a part of our special day.
+      </p>
+
+      <div class="footer-links">
+
+        <a href="#home">Home</a>
+        <a href="#story">Story</a>
+        <a href="#couple">Couple</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#venue">Venue</a>
+        <a href="#rsvp">RSVP</a>
+
+      </div>
+
+      <p class="copyright">
+        © 2026 A&F Wedding Invitation • Made with ❤️
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- JavaScript -->
+
+  <audio id="bg-music" loop>
+    <source src="assets/music/wedding.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="js/script.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+
+
+</body>
+
+
+
+</html>
